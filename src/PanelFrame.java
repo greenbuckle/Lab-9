@@ -14,6 +14,8 @@ public class PanelFrame extends JFrame implements ActionListener {
     JTextField tf1, tf2, tf3, tf4, tf5;
 
     PanelFrame(){
+
+        //buttons and text boxes
         this.setSize(500, 500);
         this.setDefaultCloseOperation(EXIT_ON_CLOSE);
         this.setLayout(new BorderLayout(10,20));
@@ -77,11 +79,12 @@ public class PanelFrame extends JFrame implements ActionListener {
     }
 
     @Override
-    public void actionPerformed(ActionEvent e) {
+    public void actionPerformed(ActionEvent e) {//when button is clicekd
         if(e.getSource() == saveButton) {
             // Open a file "vehicle.txt" in append mode
 
             try {
+                //adds info put in to vehicle.txt
                 File f = new File("vehicle.txt");
                 f.createNewFile();
                 FileWriter fw = new FileWriter(f,true);

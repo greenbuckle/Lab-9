@@ -66,11 +66,12 @@ public class VehicleSearch extends JFrame implements ActionListener {
 
     }
 
-    @Override
+    @Override //performs when button is clicked
     public void actionPerformed(ActionEvent e) {
         if(e.getSource() == searchButton) {
             System.out.println("Search Start");
             try {
+                //reads through vehicle.txt and checks if id matches and displays everything about the vehicle
                 BufferedReader br = new BufferedReader(new FileReader("vehicle.txt"));
                 String l=br.readLine();
 

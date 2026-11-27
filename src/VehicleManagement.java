@@ -33,7 +33,7 @@ public class VehicleManagement extends JFrame implements ActionListener {
             System.out.println("Add New Vehicle clicked");
             PanelFrame PF=new PanelFrame();
         }
-        else if (e.getSource() == searchButton) {
+        else if (e.getSource() == searchButton) { //search button brings up search system
             System.out.println("Search Vehicle clicked");
             VehicleSearch SS=new VehicleSearch();
         }
